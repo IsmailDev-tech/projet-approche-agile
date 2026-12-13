@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest",
-    "test:ci":"vitest run"
+    "test:ci": "vitest run"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -27,6 +27,7 @@
     "@vitejs/devtools-rolldown": "^0.8.3",
     "@vitejs/devtools-vite": "^0.8.3",
     "@vitejs/plugin-react": "^6.3.0",
+    "@vitest/coverage-v8": "^5.1.2",
     "babel-plugin-react-compiler": "^1.0.0",
     "jsdom": "^31.3.0",
     "oxlint": "^1.94.0",
